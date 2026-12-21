@@ -16,13 +16,15 @@ RoomBridge captures the sound of the app you choose, offers it as a stream on yo
 
 ## Install
 
-Download the disk image from the Releases page and drag RoomBridge to Applications. If there is no release yet, build it yourself. You need the Xcode Command Line Tools with Swift 6 or later:
+1. Download `RoomBridge-1.0.0.zip` from the [Releases page](https://github.com/stefan3189/RoomBridge/releases/latest) and open it.
+2. Drag RoomBridge to Applications and open it. macOS blocks it the first time, because this version is not notarized by Apple. Close the message.
+3. Go to System Settings → Privacy & Security, scroll down to the message about RoomBridge and click **Open Anyway**. You only need to do this once per version.
+
+Only do this for a copy from this repository. You can also build the app yourself, which avoids the warning. You need the Xcode Command Line Tools with Swift 6 or later:
 
 ```bash
 ./build.sh
 ```
-
-Then move `build/RoomBridge.app` to Applications. A version you build yourself is signed for use on your own Mac only.
 
 ## Use
 

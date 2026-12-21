@@ -14,13 +14,15 @@ RoomBridge vangt het geluid op van de app die je kiest, biedt het als stream aan
 
 ## Installeren
 
-Download het installatiebestand van de Releases-pagina en sleep RoomBridge naar Apps. Is er nog geen uitgave, bouw de app dan zelf. Je hebt de Xcode Command Line Tools met Swift 6 of nieuwer nodig:
+1. Download `RoomBridge-1.0.0.zip` van de [Releases-pagina](https://github.com/stefan3189/RoomBridge/releases/latest) en open het bestand.
+2. Sleep RoomBridge naar Apps en open de app. macOS blokkeert hem de eerste keer, omdat deze versie niet door Apple is genotariseerd. Sluit de melding.
+3. Ga naar Systeeminstellingen → Privacy en beveiliging, scrol naar de melding over RoomBridge en klik op **Open toch**. Dat hoeft maar één keer per versie.
+
+Doe dit alleen met een versie uit dit project. Je kunt de app ook zelf bouwen; dan krijg je de waarschuwing niet. Je hebt de Xcode Command Line Tools met Swift 6 of nieuwer nodig:
 
 ```bash
 ./build.sh
 ```
-
-Verplaats daarna `build/RoomBridge.app` naar Apps. Een zelfgebouwde versie is alleen ondertekend voor je eigen Mac.
 
 ## Gebruik
 
