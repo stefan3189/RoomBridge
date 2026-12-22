@@ -4,6 +4,8 @@
 
 Speel het geluid van één Mac-app op meerdere AirPlay-speakers tegelijk. [English](README.md)
 
+Speel bijvoorbeeld muziek uit Spotify op je Mac af op meerdere AirPlay-speakers in huis. Met de Spotify-app voor Mac zelf kan dat niet: daar kun je maar op één AirPlay-speaker tegelijk afspelen.
+
 RoomBridge vangt het geluid op van de app die je kiest, biedt het als stream aan op je eigen Mac en laat de app Muziek die stream afspelen. Muziek kan naar meerdere speakers tegelijk sturen.
 
 ## Wat je nodig hebt
@@ -45,4 +47,4 @@ Uitgebracht onder de [MIT-licentie](LICENSE). Het icoon is een eigen ontwerp.
 
 RoomBridge is voor persoonlijk gebruik. De app neemt niets op, downloadt niets en verwijdert geen kopieerbeveiliging. Je bent zelf verantwoordelijk voor het naleven van de voorwaarden van de dienst waarnaar je luistert; voor openbaar afspelen is meestal een aparte licentie nodig.
 
-AirPlay, Apple Music, Mac, macOS en Safari zijn handelsmerken van Apple Inc., geregistreerd in de VS en andere landen en regio's. RoomBridge is een onafhankelijke app en is niet verbonden aan of goedgekeurd door Apple Inc. of een muziekdienst.
+AirPlay, Apple Music, Mac, macOS en Safari zijn handelsmerken van Apple Inc., geregistreerd in de VS en andere landen en regio's. Spotify is een handelsmerk van Spotify AB. RoomBridge is een onafhankelijke app en is niet verbonden aan of goedgekeurd door Apple Inc. of een muziekdienst.
